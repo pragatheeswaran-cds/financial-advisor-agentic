@@ -1,0 +1,7 @@
+venv/
+.venv/
+.backend/
+.frontend/
+env/
+backend/.backend
+frontend/.frontend

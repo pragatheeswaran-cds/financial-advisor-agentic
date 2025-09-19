@@ -1,0 +1,20 @@
+{
+  "approved_stocks": [
+    "NVDA", "MSFT", "AAPL", "GOOG", "AMZN", "META", "ORCL", "MA", "PLTR", "AMD",
+    "IBM", "NOW", "BIIB", "DXCM", "GEHC", "AZN", "IDXX", "REGN", "VRTX", "GILD",
+    "AMGN", "ISRG", "JNJ", "WMT", "PG", "KO", "PEP", "COST", "CL", "KMB",
+    "GIS", "CPB", "KHC", "CLX", "EL", "XOM", "CVX", "COP", "SLB", "LNG",
+    "MPC", "PSX", "NEE", "BE", "DINO", "DAR", "QQQ", "XLK", "XLE", "XLF",
+    "VTI", "TLT", "GLD", "BTGD", "KMI"
+  ],
+  "sectors": {
+    "Technology": ["NVDA", "MSFT", "AAPL", "GOOG", "AMZN", "META", "ORCL", "PLTR", "AMD", "IBM", "NOW"],
+    "Healthcare": ["BIIB", "DXCM", "GEHC", "AZN", "IDXX", "REGN", "VRTX", "GILD", "AMGN", "ISRG", "JNJ"],
+    "Financial": ["MA"],
+    "Consumer_Staples": ["WMT", "PG", "KO", "PEP", "COST", "CL", "KMB", "GIS", "CPB", "KHC", "CLX", "EL"],
+    "Energy": ["XOM", "CVX", "COP", "SLB", "LNG", "KMI", "MPC", "PSX", "NEE", "BE", "DINO", "DAR"],
+    "ETFs": ["QQQ", "XLK", "XLE", "XLF", "VTI", "TLT", "GLD", "BTGD"]
+  },
+  "last_updated": "2024-12-19",
+  "total_count": 55
+}
